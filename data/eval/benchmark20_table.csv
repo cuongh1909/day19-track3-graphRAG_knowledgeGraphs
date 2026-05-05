@@ -1,0 +1,21 @@
+id,question,winner,flat_has_hallucination,graph_has_hallucination,flat_latency_sec,graph_latency_sec,reason
+1,OpenAI founded in year nào?,tie,False,False,2.89,3.27,Cả hai phương pháp đều cung cấp thông tin chính xác về năm thành lập của OpenAI là 2015.
+2,Ai là người sáng lập Nvidia?,tie,False,False,2.41,2.16,Cả hai đều cung cấp thông tin chính xác và đầy đủ về người sáng lập Nvidia.
+3,Anthropic tập trung vào định hướng nào trong AI?,graph,False,False,1.7,2.75,"Graph provides a more detailed context about Anthropic's focus on AI safety and its product Claude, while the flat answer is less informative."
+4,Mistral AI đặt trụ sở ở đâu?,flat,False,True,2.51,4.57,"Ngữ cảnh Flat cung cấp thông tin chính xác về địa điểm trụ sở của Mistral AI, trong khi ngữ cảnh Graph không có thông tin này."
+5,IBM Watson ban đầu nổi tiếng với chương trình gì?,tie,False,False,14.27,4.42,"Cả hai câu trả lời đều chính xác và ngắn gọn, không có sự khác biệt đáng kể về độ chính xác hay tính chính xác của thông tin."
+6,Google DeepMind là công ty con của tập đoàn nào?,tie,False,False,2.42,2.32,Cả hai phương pháp đều cung cấp thông tin chính xác và nhất quán về mối quan hệ giữa Google DeepMind và tập đoàn Alphabet Inc.
+7,OpenAI đã phát triển những dòng sản phẩm chính nào?,tie,False,False,4.89,3.28,Both FlatRAG and GraphRAG provide accurate and concise information about OpenAI's main product lines without any hallucinations.
+8,Scale AI cung cấp các dịch vụ gì liên quan LLM?,tie,False,False,2.94,3.38,Cả hai câu trả lời đều chính xác và cung cấp thông tin tương tự về dịch vụ của Scale AI liên quan đến LLM.
+9,Hugging Face có hợp tác với AWS không?,tie,False,False,2.08,2.15,ngan gon tieng Viet
+10,Nvidia có thị phần GPU rời khoảng bao nhiêu theo dữ liệu?,tie,False,False,2.12,2.73,Cả hai phương pháp đều cung cấp thông tin chính xác về thị phần GPU rời của Nvidia.
+11,Google DeepMind hình thành từ sự kiện nào và khi nào?,flat,False,True,2.66,2.82,"FlatRAG provides a more comprehensive timeline and details about the formation of Google DeepMind, including the acquisition and merger dates, while GraphRAG lacks specific details about the timeline and focuses on the founding year only."
+12,OpenAI chuyển từ nonprofit sang cấu trúc hiện tại như thế nào?,flat,False,True,4.28,2.93,Ngữ cảnh trong Graph không cung cấp thông tin chi tiết về cách OpenAI chuyển từ nonprofit sang cấu trúc hiện tại.
+13,So sánh Anthropic và OpenAI về mốc thành lập và định vị sản phẩm.,tie,False,False,7.61,3.77,Cả hai phương pháp đều cung cấp thông tin chính xác và đầy đủ về mốc thành lập và định vị sản phẩm của Anthropic và OpenAI.
+14,Công ty nào trong corpus có valuation được nêu rõ và con số là bao nhiêu?,flat,False,True,2.68,2.63,"FlatRAG cung cấp thông tin chính xác về công ty Mistral AI và valuation của nó, trong khi GraphRAG không tìm thấy thông tin nào."
+15,IBM Watson vì sao bị xem là không hiệu quả về tài chính theo dữ liệu?,tie,False,False,4.01,3.57,Cả hai câu trả lời đều cung cấp thông tin chính xác và đầy đủ về lý do IBM Watson bị xem là không hiệu quả về tài chính.
+16,Nvidia liên quan gì đến làn sóng generative AI xét theo bối cảnh dữ liệu?,graph,False,False,4.02,5.66,"Graph answer provides a more detailed context and connections between Nvidia and generative AI, emphasizing the importance of GPUs and APIs in data processing, while the flat answer is more general and less specific."
+17,Nếu hỏi về vụ kiện bản quyền liên quan dữ liệu huấn luyện thì công ty nào nổi bật?,flat,False,True,1.72,1.13,"FlatRAG cung cấp thông tin chính xác về OpenAI trong vụ kiện bản quyền, trong khi GraphRAG không tìm thấy thông tin phù hợp."
+18,"Từ góc nhìn dữ liệu hiện có, công ty nào vừa có sự kiện legal issue vừa có mốc gọi vốn/định giá lớn?",flat,False,True,2.99,3.75,"FlatRAG cung cấp thông tin chính xác về OpenAI, trong khi GraphRAG không tìm thấy thông tin phù hợp."
+19,"Hãy đối chiếu OpenAI, Anthropic, Mistral AI theo founding year, valuation và định vị model.",flat,False,True,7.15,4.64,"Thông tin về Mistral AI không đầy đủ trong ngữ cảnh của Graph, trong khi Flat cung cấp thông tin chính xác và đầy đủ hơn."
+20,"Với câu hỏi đa thực thể: mối liên hệ giữa OpenAI, Microsoft, Google DeepMind và Anthropic là gì?",tie,False,False,7.76,5.54,ngan gon tieng Viet
